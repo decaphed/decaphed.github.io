@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hasan Sarhan | Data Scientist &amp; Cybersecurity Specialist</title>
+<meta name="description" content="Portfolio of Hasan Sarhan, a data scientist and cybersecurity specialist: machine learning, AWS cloud pipelines and threat detection projects.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hasan Sarhan | Data Scientist &amp; Cybersecurity Specialist">
+<meta property="og:description" content="Machine learning, AWS cloud pipelines and threat detection projects by Hasan Sarhan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.dataset.theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'</script>
+<style>
+:root{--bg:#EEF1F7;--panel:#fff;--line:#CBD2E6;--text:#101536;--muted:#4B5275;--accent:#3330D6;--alert:#C4262B;--on-accent:#fff;--shadow:rgba(16,21,54,.08);--grid:rgba(51,48,214,.07)}
+:root[data-theme=dark]{--bg:#0E1030;--panel:#171A45;--line:#2B2F66;--text:#E9ECFF;--muted:#A9AFDB;--accent:#A5ADFF;--alert:#FF8A8A;--on-accent:#0E1030;--shadow:rgba(0,0,0,.35);--grid:rgba(165,173,255,.06);color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:5rem}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 Figtree,system-ui,sans-serif;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px}
+h1,h2,h3{font-family:'Bricolage Grotesque',Figtree,sans-serif;line-height:1.1;margin:0}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+.skip{position:absolute;left:-999px;background:var(--accent);color:var(--on-accent);padding:.5rem 1rem;z-index:20}
+.skip:focus{left:1rem;top:1rem}
+header.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.6rem;padding-bottom:.6rem;flex-wrap:wrap}
+.brand{font:800 1.2rem 'Bricolage Grotesque',sans-serif;color:var(--text);text-decoration:none}
+nav ul{display:flex;gap:.25rem 1.1rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{color:var(--text);text-decoration:none;padding:.25rem 0;border-bottom:2px solid transparent;transition:border-color .2s}
+nav a:hover{border-color:var(--accent)}
+#theme{background:none;border:1px solid var(--line);color:var(--text);border-radius:99px;padding:.3rem .9rem;font:500 1rem Figtree,sans-serif;cursor:pointer;transition:border-color .2s}
+#theme:hover{border-color:var(--accent)}
+.hero{padding:clamp(3rem,9vw,6.5rem) 0 2rem}
+.hero h1{font-size:clamp(3rem,11vw,7.5rem);font-weight:800;letter-spacing:-.03em}
+.role{font:600 clamp(1.15rem,3vw,1.6rem) 'Bricolage Grotesque',sans-serif;color:var(--accent);margin:.6rem 0 1.4rem}
+.welcome{max-width:36rem;font-size:1.25rem;margin:0 0 1.8rem}
+.btn{display:inline-block;background:var(--accent);color:var(--on-accent);font:600 1.0625rem Figtree,sans-serif;padding:.8rem 1.6rem;border-radius:99px;text-decoration:none;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px var(--shadow)}
+.signal{margin:3rem 0 0}
+.signal canvas{display:block;width:100%;height:clamp(160px,28vw,260px);border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.signal figcaption{color:var(--muted);font-size:1rem;margin-top:.6rem}
+section{padding:clamp(3rem,7vw,5rem) 0}
+h2{font-size:clamp(2rem,5vw,3rem);font-weight:800;letter-spacing:-.02em;margin-bottom:.5rem}
+.lead{color:var(--muted);max-width:40rem;margin:0 0 2.5rem}
+.about p{max-width:42rem;font-size:1.15rem;margin:1rem 0 0}
+.case{display:grid;gap:1.5rem;align-items:center;padding:1.75rem 0;border-top:1px solid var(--line)}
+.vis{aspect-ratio:2/1;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1rem;transition:border-color .25s,transform .25s}
+.case:hover .vis{border-color:var(--accent);transform:translateY(-3px)}
+.vis svg{width:100%;height:100%;display:block}
+.case h3{font-size:clamp(1.5rem,3.2vw,2rem);margin:.2rem 0 .6rem}
+.type{color:var(--alert);font-weight:600;margin:0}
+.case p{margin:0 0 1rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;margin:0 0 1.1rem;padding:0}
+.chips li{border:1px solid var(--line);background:var(--panel);border-radius:6px;padding:.1rem .6rem;font-size:1rem}
+.more{margin-top:1rem}
+@media(min-width:800px){.case{grid-template-columns:1fr 1fr;gap:3rem}.case:nth-child(even) .vis{order:2}}
+.tl{border-left:2px solid var(--line);margin:0;padding:0 0 0 1.5rem;list-style:none}
+.tl>li{position:relative;padding-bottom:2.2rem}
+.tl>li::before{content:"";position:absolute;left:calc(-1.5rem - 7px);top:.5rem;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--bg)}
+.tl h3{font-size:1.4rem}
+.meta{color:var(--muted);margin:.2rem 0 .7rem}
+.tl ul{margin:0;padding-left:1.1rem;max-width:46rem}
+.tl ul li{margin-bottom:.35rem}
+.skills{margin:0}
+.skills div{display:grid;gap:.4rem;padding:1.1rem 0;border-top:1px solid var(--line)}
+.skills dt{font:600 1.15rem 'Bricolage Grotesque',sans-serif}
+.skills dd{margin:0}
+.skills .chips{margin:0}
+@media(min-width:800px){.skills div{grid-template-columns:15rem 1fr;gap:2rem}}
+.edu{list-style:none;margin:0;padding:0}
+.edu li{padding:1rem 0;border-top:1px solid var(--line)}
+.edu strong{font:600 1.2rem 'Bricolage Grotesque',sans-serif;display:block}
+.edu span{color:var(--muted)}
+.contact a.mail{font:800 clamp(1.4rem,5vw,3rem) 'Bricolage Grotesque',sans-serif;word-break:break-all}
+.links{display:flex;gap:1rem;flex-wrap:wrap;list-style:none;padding:0;margin:1.5rem 0 0}
+footer{border-top:1px solid var(--line);padding:1.5rem 0;color:var(--muted)}
+dialog{width:min(680px,92vw);max-height:88vh;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:16px;padding:1.75rem;box-shadow:0 20px 60px var(--shadow)}
+dialog::backdrop{background:rgba(8,10,32,.65)}
+dialog h2{font-size:1.9rem;padding-right:3rem}
+dialog .x{position:absolute;top:1rem;right:1rem;background:none;border:1px solid var(--line);color:var(--text);border-radius:99px;padding:.3rem .9rem;font:500 1rem Figtree,sans-serif;cursor:pointer}
+dialog .x:hover{border-color:var(--accent)}
+dialog h3{font-size:1.1rem;margin:1.2rem 0 .4rem}
+@media(max-width:600px){dialog{width:100%;max-width:none;height:100%;max-height:none;margin:0;border-radius:0;border:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="#top">Hasan Sarhan</a>
+<nav aria-label="Main"><ul>
+<li><a href="#work">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li>
+</ul></nav>
+<button id="theme" type="button" aria-pressed="false">Dark mode</button>
+</div></header>
+
+<main id="top">
+<div class="wrap">
+<div class="hero">
+<h1>Hasan Sarhan</h1>
+<p class="role">Data Scientist | Cybersecurity Specialist</p>
+<p class="welcome">Welcome, and thank you for stopping by. Here you’ll find the work where I turn raw data into decisions and build systems that stay alert to what goes wrong.</p>
+<a class="btn" href="#work">See my work</a>
+<figure class="signal">
+<canvas id="sig" aria-hidden="true"></canvas>
+<figcaption>A simulated sensor signal. When it crosses the threshold, it gets flagged. The same idea sits behind my machine learning and my threat detection work.</figcaption>
+</figure>
+</div>
+</div>
+
+<section class="about" id="about"><div class="wrap">
+<h2>About me</h2>
+<p>A technically driven ICT professional with a background in cybersecurity and practical experience in Data Science, Applied Machine Learning and cloud-based solutions. Experienced in developing predictive maintenance models using time-series sensor data, engineering features and building automated data pipelines.</p>
+<p>Proficient in Python, ML and AWS services, with hands-on experience deploying machine learning solutions and developing data-driven applications. I combine analytical thinking, software development and cloud engineering capabilities to deliver practical, data-driven solutions.</p>
+</div></section>
+
+<section id="work"><div class="wrap">
+<h2>Projects</h2>
+<p class="lead">Three projects across machine learning, cloud engineering and security. Open any of them for the full details.</p>
+
+<article class="case" id="p-pump">
+<div class="vis"><svg viewBox="0 0 240 120" role="img" aria-label="Sensor signal with one spike flagged above a threshold line"><line x1="0" x2="240" y1="38" y2="38" stroke="var(--alert)" stroke-width="1.5" stroke-dasharray="5 5"/><path d="M0 78 L20 70 L40 80 L60 66 L80 76 L100 64 L120 74 L138 52 L150 14 L162 50 L180 70 L200 62 L220 72 L240 66" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round"/><circle cx="150" cy="14" r="8" fill="none" stroke="var(--alert)" stroke-width="2.5"/></svg></div>
+<div>
+<p class="type">Machine learning</p>
+<h3>Pump Predictive Maintenance System</h3>
+<p>A machine learning model that turns engineered time-series sensor features into real-time equipment fault probability scores, built into a pump monitoring dashboard.</p>
+<ul class="chips"><li>Python</li><li>XGBoost</li><li>Node-RED</li><li>Time-Series Sensor Data</li></ul>
+<button class="btn" type="button" data-open="pump">View details</button>
+</div>
+</article>
+
+<article class="case" id="p-meridian">
+<div class="vis"><svg viewBox="0 0 240 120" role="img" aria-label="Four connected steps of a cloud pipeline ending in a database"><g stroke="var(--line)" stroke-width="2"><line x1="50" x2="70" y1="60" y2="60"/><line x1="110" x2="130" y1="60" y2="60"/><line x1="170" x2="190" y1="60" y2="60"/></g><g fill="var(--bg)" stroke="var(--accent)" stroke-width="2.5"><rect x="10" y="38" width="40" height="44" rx="8"/><rect x="70" y="38" width="40" height="44" rx="8"/><rect x="130" y="38" width="40" height="44" rx="8" fill="var(--accent)"/></g><g fill="none" stroke="var(--accent)" stroke-width="2.5"><ellipse cx="210" cy="46" rx="20" ry="8"/><path d="M190 46 V74 A20 8 0 0 0 230 74 V46"/></g><path d="M20 96 H200" stroke="var(--alert)" stroke-width="2" stroke-dasharray="3 6"/></svg></div>
+<div>
+<p class="type">Cloud engineering</p>
+<h3>Meridian - Student Risk Monitoring Pipeline</h3>
+<p>Cloud infrastructure and automated workflows for a student risk scoring pipeline, with AI-written plain-language explanations for each risk score.</p>
+<ul class="chips"><li>AWS CDK</li><li>Lambda</li><li>SageMaker</li><li>Bedrock</li><li>Step Functions</li><li>Aurora PostgreSQL</li></ul>
+<button class="btn" type="button" data-open="meridian">View details</button>
+</div>
+</article>
+
+<article class="case" id="p-honeynet">
+<div class="vis"><svg viewBox="0 0 240 120" role="img" aria-label="Network map with a firewall in the centre and one honeypot highlighted"><g stroke="var(--line)" stroke-width="2"><line x1="120" y1="60" x2="40" y2="25"/><line x1="120" y1="60" x2="40" y2="95"/><line x1="120" y1="60" x2="205" y2="25"/><line x1="120" y1="60" x2="205" y2="95"/></g><g fill="var(--bg)" stroke="var(--accent)" stroke-width="2.5"><circle cx="40" cy="25" r="12"/><circle cx="40" cy="95" r="12"/><circle cx="205" cy="95" r="12"/></g><circle cx="205" cy="25" r="12" fill="none" stroke="var(--alert)" stroke-width="2.5"/><circle cx="205" cy="25" r="20" fill="none" stroke="var(--alert)" stroke-width="1.5" stroke-dasharray="3 5"/><rect x="104" y="44" width="32" height="32" rx="6" fill="var(--accent)"/></svg></div>
+<div>
+<p class="type">Cybersecurity</p>
+<h3>HoneyNet - Hybrid Threat Detection Lab</h3>
+<p>A hybrid honeypot environment that mixes physical and virtual systems, wired into a SIEM and firewall to compare how well simulated attacks are detected.</p>
+<ul class="chips"><li>Wazuh</li><li>Suricata</li><li>Shuffle</li><li>Raspberry Pi</li><li>Virtual Machines</li></ul>
+<button class="btn" type="button" data-open="honeynet">View details</button>
+</div>
+</article>
+<p class="more">More of my code is on <a href="https://github.com/decaphed" rel="noopener">GitHub</a>.</p>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<h2>Experience</h2>
+<p class="lead">Data science training and two internships, all in Bahrain.</p>
+<ol class="tl">
+<li><h3>Data Science Bootcamp Fellow</h3><p class="meta">General Assembly, Bahrain, November 2026</p><ul>
+<li>Completed hands-on training in Python programming, data manipulation, exploratory data analysis (EDA), statistical analysis and data visualization.</li>
+<li>Applied supervised machine learning techniques, including linear regression, logistic regression and K-Nearest Neighbors (KNN), using Scikit-learn.</li>
+<li>Performed data preprocessing, feature engineering, model evaluation, cross-validation and regularization to develop and assess predictive models.</li>
+<li>Developed and deployed a multi-page Coffee Shop Tracker using Streamlit and Pandas, featuring menu management, sales tracking, point-of-sale functionality and interactive dashboards.</li></ul></li>
+<li><h3>AI and Software Development Intern</h3><p class="meta">ASIA (Accelerated Services for Instrument and Automation), Bahrain, July 2026 – August 2026</p><ul>
+<li>Developed a full-stack pump monitoring dashboard integrating a database, backend sensor data processing and live frontend visualizations.</li>
+<li>Simulated sensor readings using Node-RED to support the development and testing of the monitoring pipeline.</li>
+<li>Trained and deployed an XGBoost predictive maintenance model using engineered features from time-series sensor data to generate real-time fault probability scores.</li>
+<li>Implemented forecasting and trend analysis capabilities to identify potential short-term equipment faults.</li>
+<li>Leveraged Claude Code and Kiro to support backend and frontend development.</li></ul></li>
+<li><h3>AWS CIC Intern</h3><p class="meta">AWS Cloud Innovation Center, Bahrain, February 2026 – June 2026</p><ul>
+<li>Developed and deployed serverless backend infrastructure on AWS, integrating cloud storage, compute and workflow automation.</li>
+<li>Built a machine learning pipeline that extracts grades and credits from student transcripts and evaluates student risk using a trained model.</li>
+<li>Developed AWS Lambda functions to process transcript uploads, execute batch scoring and store results in a database.</li>
+<li>Collaborated with backend, machine learning and frontend team members in an agile environment to deliver an integrated student monitoring system.</li>
+<li>Utilized Claude Code and Kiro to accelerate Lambda function development and data pipeline implementation.</li></ul></li>
+</ol>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Skills and tools</h2>
+<dl class="skills">
+<div><dt>Data Science &amp; Machine Learning</dt><dd><ul class="chips"><li>Python</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li><li>XGBoost</li><li>Exploratory Data Analysis (EDA)</li><li>Data Cleaning</li><li>Feature Engineering</li><li>Regression</li><li>Classification</li><li>Model Evaluation</li><li>Predictive Maintenance</li><li>Time-Series Analysis and Forecasting</li></ul></dd></div>
+<div><dt>Cloud &amp; Data Engineering</dt><dd><ul class="chips"><li>AWS Lambda</li><li>AWS SageMaker</li><li>AWS Bedrock</li><li>AWS Step Functions</li><li>AWS CDK</li><li>Aurora PostgreSQL</li><li>Data Pipeline Development</li><li>Serverless Architecture</li><li>Workflow Automation</li></ul></dd></div>
+<div><dt>Cybersecurity &amp; Infrastructure</dt><dd><ul class="chips"><li>Wazuh</li><li>Suricata</li><li>Shuffle</li><li>pfSense</li><li>Cisco Packet Tracer</li><li>Network Segmentation</li><li>VLANs</li><li>ACLs</li><li>NAT</li><li>PAT</li><li>DMZ Segmentation</li></ul></dd></div>
+<div><dt>Programming &amp; Development</dt><dd><ul class="chips"><li>Python</li><li>Bash</li><li>Git</li><li>Docker</li><li>Node-RED</li><li>Streamlit</li></ul></dd></div>
+<div><dt>AI &amp; Development Tools</dt><dd><ul class="chips"><li>Claude Code</li><li>Kiro</li><li>Codex</li><li>Cursor</li></ul></dd></div>
+<div><dt>Data Visualization</dt><dd><ul class="chips"><li>Matplotlib</li><li>Plotly</li><li>Seaborn</li></ul></dd></div>
+<div><dt>Languages</dt><dd><ul class="chips"><li>Arabic (Native)</li><li>English (Fluent)</li></ul></dd></div>
+</dl>
+</div></section>
+
+<section id="education"><div class="wrap">
+<h2>Education and certification</h2>
+<ul class="edu">
+<li><strong>Bachelor of Information and Communications Technology (Cybersecurity)</strong><span>Bahrain Polytechnic, July 2026</span></li>
+<li><strong>Data Science Bootcamp Program</strong><span>General Assembly, Bahrain, November 2026</span></li>
+<li><strong>AWS AI Practitioner</strong><span>Amazon Web Services, 2026</span></li>
+</ul>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<h2>Contact</h2>
+<p class="lead">Want to talk about data, machine learning or security? Send me a message.</p>
+<a class="mail" href="mailto:Hasan.ict05@gmail.com">Hasan.ict05@gmail.com</a>
+<ul class="links">
+<li><a class="btn" href="https://www.linkedin.com/in/hasansarhan-" rel="noopener">LinkedIn</a></li>
+<li><a class="btn" href="https://github.com/decaphed" rel="noopener">GitHub</a></li>
+</ul>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Hasan Sarhan</div></footer>
+
+<dialog id="dlg" aria-labelledby="dlg-title"><button class="x" type="button" id="close">Close</button><div id="dlg-body"></div></dialog>
+
+<template id="tpl-pump"><h2 id="dlg-title">Pump Predictive Maintenance System</h2><p class="type">Machine learning</p>
+<p>Developed and deployed a machine learning model using engineered time-series sensor features to generate real-time equipment fault probability scores. Integrated the model into a pump monitoring dashboard with forecasting and trend analysis capabilities.</p>
+<h3>Tools</h3><ul class="chips"><li>Python</li><li>XGBoost</li><li>Node-RED</li><li>Time-Series Sensor Data</li></ul></template>
+<template id="tpl-meridian"><h2 id="dlg-title">Meridian - Student Risk Monitoring Pipeline</h2><p class="type">Cloud engineering</p>
+<p>Built cloud infrastructure and automated workflows for a student risk scoring pipeline. Implemented machine learning endpoint lifecycle management to reduce cloud costs and used AI to extract structured information from transcripts and generate plain-language explanations for risk scores.</p>
+<h3>Tools</h3><ul class="chips"><li>AWS CDK</li><li>Lambda</li><li>SageMaker</li><li>Bedrock</li><li>Step Functions</li><li>Aurora PostgreSQL</li></ul></template>
+<template id="tpl-honeynet"><h2 id="dlg-title">HoneyNet - Hybrid Threat Detection Lab</h2><p class="type">Cybersecurity</p>
+<p>Developed a hybrid honeypot environment combining physical and virtual systems to create realistic attack surfaces. Integrated honeypots with a SIEM and firewall to monitor simulated attacks and compare detection performance.</p>
+<h3>Tools</h3><ul class="chips"><li>Wazuh</li><li>Suricata</li><li>Shuffle</li><li>Raspberry Pi</li><li>Virtual Machines</li></ul></template>
+
+<script>
+(function(){
+var root=document.documentElement,btn=document.getElementById('theme');
+function label(){var d=root.dataset.theme==='dark';btn.textContent=d?'Light mode':'Dark mode';btn.setAttribute('aria-pressed',d)}
+btn.addEventListener('click',function(){root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';label();colors();if(still)draw()});
+label();
+
+var dlg=document.getElementById('dlg'),body=document.getElementById('dlg-body');
+function route(){
+ var id=location.hash.slice(1),t=id&&document.getElementById('tpl-'+id);
+ if(t){body.replaceChildren(t.content.cloneNode(true));if(!dlg.open)dlg.showModal()}
+ else if(dlg.open)dlg.close();
+}
+document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){location.hash=b.dataset.open})});
+document.getElementById('close').addEventListener('click',function(){dlg.close()});
+dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+dlg.addEventListener('close',function(){if(document.getElementById('tpl-'+location.hash.slice(1)))history.replaceState(null,'',location.pathname+location.search)});
+window.addEventListener('hashchange',route);route();
+
+var c=document.getElementById('sig'),x=c.getContext('2d'),W=0,H=0,S=3,n=0,spike=0,data=[],col={};
+var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function colors(){var s=getComputedStyle(root);['accent','alert','muted','line'].forEach(function(k){col[k]=s.getPropertyValue('--'+k).trim()})}
+function next(){
+ n++;if(n%300===140)spike=16;
+ var a=0,f=false;
+ if(spike>0){a=Math.sin((16-spike)/16*Math.PI)*.95;f=spike===8;spike--}
+ return{v:Math.sin(n*.045)*.28+Math.sin(n*.13)*.1+(Math.random()-.5)*.08+a,f:f};
+}
+function size(){
+ var r=c.getBoundingClientRect(),d=window.devicePixelRatio||1;
+ W=r.width;H=r.height;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);
+ var len=Math.ceil(W/S)+2;data=[];n=0;spike=0;
+ for(var i=0;i<len;i++){if(still&&i===Math.floor(len*.62))spike=16;data.push(next())}
+}
+function Y(v){return H*.55-v*H*.4}
+function draw(){
+ x.clearRect(0,0,W,H);
+ var ty=Y(.6);
+ x.strokeStyle=col.alert;x.lineWidth=1.5;x.setLineDash([6,6]);x.beginPath();x.moveTo(0,ty);x.lineTo(W,ty);x.stroke();x.setLineDash([]);
+ x.fillStyle=col.alert;x.font='500 16px Figtree,sans-serif';x.fillText('threshold',12,ty-8);
+ x.lineWidth=2.5;x.lineJoin='round';
+ for(var i=1;i<data.length;i++){
+  x.strokeStyle=data[i].v>.6?col.alert:col.accent;
+  x.beginPath();x.moveTo((i-1)*S,Y(data[i-1].v));x.lineTo(i*S,Y(data[i].v));x.stroke();
+ }
+ for(var j=0;j<data.length;j++){if(data[j].f){
+  var px=j*S,py=Y(data[j].v);
+  x.strokeStyle=col.alert;x.lineWidth=2.5;x.beginPath();x.arc(px,py,10,0,6.2832);x.stroke();
+  x.fillStyle=col.alert;x.font='600 16px Figtree,sans-serif';
+  if(px>120&&px<W-170)x.fillText('anomaly flagged',px+16,py+6);
+ }}
+}
+var tick=0;
+function loop(){tick++;if(tick%2===0){data.shift();data.push(next());draw()}requestAnimationFrame(loop)}
+colors();size();draw();
+if(!still)requestAnimationFrame(loop);
+var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){size();draw()},150)});
+})();
+</script>
+</body>
+</html>
