@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hasan Sarhan | Cybersecurity and Data Science</title>
+<meta name="description" content="Portfolio of Hasan Sarhan: cybersecurity, data science and practical building, with projects, skills and experience.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hasan Sarhan | Cybersecurity and Data Science">
+<meta property="og:description" content="Projects, skills and experience in cybersecurity, data science and practical building.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 1h8v14l-4-3-4 3z' fill='%239C4A32'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+:root{--paper:#F3EBDC;--ink:#2E2B28;--muted:#5E564D;--accent:#9C4A32;--line:#D3C4A8;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#232020;--ink:#EDE4D3;--muted:#BFB4A2;--accent:#E3A085;--line:#48413A;color-scheme:dark}}
+:root[data-theme=dark]{--paper:#232020;--ink:#EDE4D3;--muted:#BFB4A2;--accent:#E3A085;--line:#48413A;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:400 1.125rem/1.65 Karla,system-ui,sans-serif;overflow-wrap:break-word}
+h1,h2,h3,.statement{font-family:Fraunces,Georgia,serif;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(3rem,11vw,6rem);font-weight:600;letter-spacing:-.02em}
+h2{font-size:clamp(1.8rem,5vw,2.4rem);font-weight:600}
+h3{font-size:1.3rem;font-weight:600}
+a{color:var(--accent);text-underline-offset:4px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+main,footer{max-width:760px;margin:0 auto;padding:0 24px}
+section{padding:56px 0;scroll-margin-top:64px}
+section+section::before{content:"";display:block;height:10px;margin-bottom:56px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='10'%3E%3Cellipse cx='9' cy='5' rx='8' ry='3.5' fill='none' stroke='%23B0765C' stroke-width='1.4'/%3E%3Cpath d='M17 5h3' stroke='%23B0765C' stroke-width='1.4'/%3E%3C/svg%3E") repeat-x}
+.hero{min-height:82vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:20px}
+.role{font:italic 400 clamp(1.3rem,4vw,1.8rem)/1.3 Fraunces,Georgia,serif;color:var(--accent)}
+.welcome{max-width:34em}
+.btn{display:inline-block;background:var(--accent);color:var(--paper);font-weight:700;text-decoration:none;padding:12px 24px;border-radius:3px}
+.btn:hover{background:var(--ink)}
+.statement{font-size:clamp(1.6rem,4.5vw,2.3rem);margin:20px 0 24px}
+.note{color:var(--muted);margin:6px 0 24px}
+.about p+p{margin-top:14px}
+ul{list-style:none}
+.list li{padding:22px 0;border-bottom:1px solid var(--line)}
+.list li:last-child{border:0}
+summary{cursor:pointer;color:var(--accent);font-weight:700;width:max-content;list-style:none;padding:6px 0;text-decoration:underline;text-underline-offset:4px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"Read more"}
+details[open] summary::after{content:"Show less"}
+details p{border-left:2px dashed var(--accent);padding-left:16px;margin-top:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+dl{display:grid;grid-template-columns:8rem 1fr;gap:14px 16px}
+dt{font:600 1.15rem Fraunces,Georgia,serif}
+#contact{min-height:60vh}
+#contact li{margin-top:14px}
+footer{color:var(--muted);padding-bottom:96px}
+.marks{position:fixed;z-index:5;top:0;left:0;right:0;display:flex;justify-content:center;align-items:flex-start;gap:3px;height:52px;background:var(--paper);border-bottom:1px solid var(--line)}
+.marks a{--c:#9C4A32;position:relative;isolation:isolate;color:#FAF3E6;font-size:.8125rem;font-weight:700;text-decoration:none;padding:8px 6px 14px}
+.marks a:nth-child(3n+2){--c:#55664A}
+.marks a:nth-child(3n){--c:#6E4458}
+.marks a::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--c);clip-path:polygon(0 0,100% 0,100% 100%,50% calc(100% - 7px),0 100%)}
+.marks a[aria-current]{padding-bottom:20px}
+.marks a:focus-visible{outline:2px solid #FAF3E6;outline-offset:-4px}
+#theme{position:fixed;z-index:5;right:16px;bottom:16px;font:700 .9rem Karla,sans-serif;color:var(--ink);background:var(--paper);border:1px solid var(--ink);border-radius:30px;padding:10px 16px;cursor:pointer}
+#theme:hover{background:var(--ink);color:var(--paper)}
+@media (min-width:1000px){
+.marks{left:auto;top:50%;transform:translateY(-50%);flex-direction:column;align-items:flex-end;gap:10px;height:auto;background:none;border:0}
+.marks a,.marks a[aria-current]{width:120px;padding:9px 12px 9px 24px;font-size:.9rem;translate:18px 0}
+.marks a::before{clip-path:polygon(0 0,100% 0,100% 100%,0 100%,11px 50%)}
+.marks a::after{content:"";position:absolute;inset:4px 0 4px 16px;border-block:1px dashed #FAF3E680;pointer-events:none}
+.marks a:hover,.marks a:focus-visible{translate:8px 0}
+.marks a[aria-current]{translate:0}
+section{scroll-margin-top:16px}
+}
+@media (max-width:480px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:14px}}
+@media (prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+.marks a{transition:translate .2s,padding .2s}
+}
+</style>
+</head>
+<body>
+<nav class="marks" aria-label="Bookmarks">
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#skills">Skills</a>
+  <a href="#experience">Work</a>
+  <a href="#education">Study</a>
+  <a href="#certification">Cert</a>
+  <a href="#contact">Hello</a>
+</nav>
+<button id="theme" type="button">Dark mode</button>
+
+<main>
+<section class="hero">
+  <h1>Hasan Sarhan</h1>
+  <p class="role">Cybersecurity and Data Science</p>
+  <p class="welcome">Welcome in—take your time exploring how I connect cybersecurity, data science, and practical building, and say hello if you'd like to chat.</p>
+  <a class="btn" href="#projects">See my work</a>
+</section>
+
+<section id="about" class="about" aria-labelledby="h-about">
+  <h2 id="h-about">Who I am</h2>
+  <p class="statement">I work where cybersecurity and data science meet, and I like to build practical things there, one careful stitch at a time.</p>
+  <p>I’m Hasan. I studied Information and Communications Technology (Cybersecurity) at Bahrain Polytechnic, then joined the Data Science Bootcamp at General Assembly.</p>
+  <p>Away from the keyboard, I take inspiration from crocheting and reading.</p>
+</section>
+
+<section id="projects" aria-labelledby="h-projects">
+  <h2 id="h-projects">Projects</h2>
+  <p class="note">A few favourite chapters. No spoilers until you ask.</p>
+  <ul class="list">
+    <li>
+      <h3>PdM model for a pump</h3>
+      <p>Predictive maintenance, from model to dashboard.</p>
+      <details><summary><span class="sr">PdM model for a pump: </span></summary>
+        <p>Full-stack predictive maintenance dashboard (XGBoost, Node-RED).</p></details>
+    </li>
+    <li>
+      <h3>Meridian</h3>
+      <p>A pipeline about student risk.</p>
+      <details><summary><span class="sr">Meridian: </span></summary>
+        <p>AWS CIC student risk pipeline (Serverless/Lambda).</p></details>
+    </li>
+    <li>
+      <h3>What Drives Airline Satisfaction?</h3>
+      <p>Looking into the data to find the problem and suggest fixes.</p>
+      <details><summary><span class="sr">What Drives Airline Satisfaction?: </span></summary>
+        <p>At General Assembly, I did exploratory data analysis (EDA) on an airline satisfaction dataset to figure out their problem and give recommendations.</p></details>
+    </li>
+    <li>
+      <h3>Predicting Rent Prices in Bahrain</h3>
+      <p>Which model guesses the rent best?</p>
+      <details><summary><span class="sr">Predicting Rent Prices in Bahrain: </span></summary>
+        <p>Also at General Assembly, I worked on a dataset to predict rent prices using different models, to see which one performed better using MAE. I did the EDA and cleaned the data as well.</p></details>
+    </li>
+  </ul>
+</section>
+
+<section id="skills" aria-labelledby="h-skills">
+  <h2 id="h-skills">Skills and tools</h2>
+  <p class="note">What’s in my yarn basket.</p>
+  <dl>
+    <dt>Data</dt><dd>Pandas, Matplotlib, Seaborn, Missingno</dd>
+    <dt>Security</dt><dd>Kali, Bash, Wazuh, Suricata, pfSense</dd>
+    <dt>Models</dt><dd>Scikit-learn</dd>
+  </dl>
+</section>
+
+<section id="experience" aria-labelledby="h-exp">
+  <h2 id="h-exp">Experience</h2>
+  <ul class="list">
+    <li><h3>Data Science Bootcamp Fellow</h3><p>General Assembly, Bahrain</p></li>
+    <li><h3>AI and Software Development Intern</h3><p>ASIA (Accelerated Services for Instrument and Automation)</p></li>
+    <li><h3>AWS CIC Intern</h3><p>AWS Cloud Innovation Center</p></li>
+  </ul>
+</section>
+
+<section id="education" aria-labelledby="h-edu">
+  <h2 id="h-edu">Education</h2>
+  <ul class="list">
+    <li><h3>Data Science Bootcamp Program</h3><p>General Assembly, Bahrain<br>Nov 2026</p></li>
+    <li><h3>Bachelor of Information and Communications Technology (Cybersecurity)</h3><p>Bahrain Polytechnic<br>July 2026</p></li>
+  </ul>
+</section>
+
+<section id="certification" aria-labelledby="h-cert">
+  <h2 id="h-cert">Certification</h2>
+  <ul class="list">
+    <li><h3>AWS AI Practitioner</h3><p>Amazon Web Services, 2026</p></li>
+  </ul>
+</section>
+
+<section id="contact" aria-labelledby="h-contact">
+  <h2 id="h-contact">Say hello</h2>
+  <p class="note">You made it to the last page. I’d love to hear from you.</p>
+  <ul>
+    <li>Email: <a href="mailto:hasan.ict05@gmail.com">hasan.ict05@gmail.com</a></li>
+    <li>LinkedIn: <a href="https://www.linkedin.com/in/hasansarhan-/">linkedin.com/in/hasansarhan-</a></li>
+    <li>GitHub: <a href="https://github.com/decaphed/decaphed">github.com/decaphed/decaphed</a></li>
+  </ul>
+</section>
+</main>
+<footer><p>Thanks for reading. The bookmarks will take you back to any good bits.</p></footer>
+
+<script>
+const root = document.documentElement;
+const btn = document.getElementById('theme');
+const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+const label = () => { btn.textContent = isDark() ? 'Light mode' : 'Dark mode'; };
+btn.addEventListener('click', () => {
+  root.dataset.theme = isDark() ? 'light' : 'dark';
+  try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+  label();
+});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', label);
+label();
+
+// Pull out the bookmark for the section being read
+const marks = [...document.querySelectorAll('.marks a')];
+const spy = () => {
+  const atEnd = innerHeight + scrollY >= root.scrollHeight - 4;
+  let current;
+  marks.forEach(a => {
+    if (document.querySelector(a.hash).getBoundingClientRect().top < innerHeight * 0.4) current = a;
+  });
+  if (atEnd) current = marks[marks.length - 1];
+  marks.forEach(a => a === current ? a.setAttribute('aria-current', 'location') : a.removeAttribute('aria-current'));
+};
+addEventListener('scroll', spy, { passive: true });
+addEventListener('resize', spy);
+spy();
+</script>
+</body>
+</html>
